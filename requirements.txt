@@ -1,0 +1,11 @@
+numpy
+pandas
+torch
+librosa
+scipy
+scikit-learn
+matplotlib
+tqdm
+ipython
+ipykernel
+soundfile

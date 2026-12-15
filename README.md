@@ -14,8 +14,6 @@ We compare three neural network architectures using the GTZAN and FMA datasets:
 
 We also investigate the impact of mono and stereo audio inputs on classification performance.
 
-The models are compared based on classification accuracy, training time, and the number of trainable parameters.
-
 ## Audio Generation
 
 We explore Transformer-based audio generation using the GTZAN dataset and evaluate the quality of the generated audio.
@@ -25,7 +23,7 @@ We explore Transformer-based audio generation using the GTZAN dataset and evalua
 | Directory | Description |
 |---|---|
 | `cnn_mono/` | Model comparison using mono audio |
-| `cnn_stero/` | Model comparison using stereo audio |
+| `cnn_stereo/` | Model comparison using stereo audio |
 | `transformer/` | Audio generation and quality evaluation |
 
 ## Datasets
@@ -34,5 +32,34 @@ We explore Transformer-based audio generation using the GTZAN dataset and evalua
 - FMA (Free Music Archive) Dataset
 
 ## Setup and Usage
+Install the required dependencies from the repository root:
 
-Environment setup, required dependencies, and model execution instructions will be provided as the implementations are finalized.
+```bash
+pip install -r requirements.txt
+```
+
+### 1. Mono Classification (`cnn_mono/`)
+
+<!-- To be completed by Ron-->
+
+### 2. Stereo Classification (`cnn_stereo/`)
+
+The experiments progress from initial model development to a systematic comparison of model architectures and audio input formats.
+
+| Notebook | Description |
+|---|---|
+| `CNN_for_stereo_local.ipynb` | Establishes a CNN baseline and prepares the FMA-small dataset. |
+| `LSTM_for_stereo_local.ipynb` | Explores LSTM, CNN+LSTM, and pretrained model configurations. |
+| `FMA_stereo_model_comparison.ipynb` | Compares 15 model configurations and evaluates L/R, mono, and Mid/Side inputs. |
+
+**Execution Instructions**
+
+1. Open the `cnn_stero/` folder in VS Code or Jupyter Notebook.
+2. Keep the provided `data/fma_stereo_split.csv` if want to reproduce the original data split.
+3. Run the notebooks in the order listed above. The first notebook automatically downloads and extracts the FMA-small dataset if needed.
+
+The first two notebooks document the initial model exploration, and the final notebook produces the experimental results presented in the report. The final notebook can also run independently if the dataset and split CSV are available.
+
+### 3. Audio Generation (`transformer/`)
+
+<!-- To be completed by Eldad-->
