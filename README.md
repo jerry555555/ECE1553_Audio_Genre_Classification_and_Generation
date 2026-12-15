@@ -22,9 +22,9 @@ We explore Transformer-based audio generation using the GTZAN dataset and evalua
 
 | Directory | Description |
 |---|---|
-| `cnn_mono/` | Model comparison using mono audio |
-| `cnn_stereo/` | Model comparison using stereo audio |
-| `transformer/` | Audio generation and quality evaluation |
+| `cnn_mono/` | Model comparison using GTZAN dataset |
+| `cnn_stereo/` | Model comparison using FMA dataset |
+| `transformer/` | Audio generation and quality evaluation on GTZAN dataset |
 
 ## Datasets
 
@@ -40,7 +40,7 @@ pip install -r requirements.txt
 
 ### 1. Mono Classification (`cnn_mono/`)
 
-<!-- To be completed by Ron-->
+*To be completed by Ron.*
 
 ### 2. Stereo Classification (`cnn_stereo/`)
 
@@ -58,8 +58,8 @@ The experiments progress from initial model development to a systematic comparis
 2. Keep the provided `data/fma_stereo_split.csv` if want to reproduce the original data split.
 3. Run the notebooks in the order listed above. The first notebook automatically downloads and extracts the FMA-small dataset if needed.
 
-The first two notebooks document the initial model exploration, and the final notebook produces the experimental results presented in the report. The final notebook can also run independently if the dataset and split CSV are available.
+The first two notebooks document the initial model exploration, and the final notebook produces the experimental results presented in the report. The final notebook can also run independently. Download [fma_small.zip](https://os.unil.cloud.switch.ch/fma/fma_small.zip) and place it in the `data/` folder alongside the provided `fma_stereo_split.csv`.
 
 ### 3. Audio Generation (`transformer/`)
 
-<!-- To be completed by Eldad-->
+*To be completed by Eldad.*
