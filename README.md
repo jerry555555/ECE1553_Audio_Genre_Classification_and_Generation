@@ -22,9 +22,9 @@ We explore Transformer-based audio generation using the GTZAN dataset and evalua
 
 | Directory | Description |
 |---|---|
-| `cnn_mono/` | Model comparison using GTZAN dataset |
-| `cnn_stereo/` | Model comparison using FMA dataset |
-| `transformer/` | Audio generation and quality evaluation on GTZAN dataset |
+| `GTZAN_classification/` | Model comparison using GTZAN dataset |
+| `FMA_classification/` | Model comparison using FMA dataset |
+| `GTZAN_generation/` | Audio generation and quality evaluation on GTZAN dataset |
 
 ## Datasets
 
@@ -38,11 +38,11 @@ Install the required dependencies from the repository root:
 pip install -r requirements.txt
 ```
 
-### 1. Mono Classification (`cnn_mono/`)
+### 1. Mono Classification (`GTZAN_classification/`)
 
 *To be completed by Ron.*
 
-### 2. Stereo Classification (`cnn_stereo/`)
+### 2. Stereo Classification (`FMA_classification/`)
 
 The experiments progress from initial model development to a systematic comparison of model architectures and audio input formats.
 
@@ -54,12 +54,12 @@ The experiments progress from initial model development to a systematic comparis
 
 **Execution Instructions**
 
-1. Open the `cnn_stero/` folder in VS Code or Jupyter Notebook.
+1. Open the `FMA_classification/` folder in VS Code or Jupyter Notebook.
 2. Keep the provided `data/fma_stereo_split.csv` if want to reproduce the original data split.
 3. Run the notebooks in the order listed above. The first notebook automatically downloads and extracts the FMA-small dataset if needed.
 
 The first two notebooks document the initial model exploration, and the final notebook produces the experimental results presented in the report. The final notebook can also run independently. Download [fma_small.zip](https://os.unil.cloud.switch.ch/fma/fma_small.zip) and place it in the `data/` folder alongside the provided `fma_stereo_split.csv`.
 
-### 3. Audio Generation (`transformer/`)
+### 3. Audio Generation (`GTZAN_generation/`)
 
 *To be completed by Eldad.*
