@@ -58,5 +58,5 @@ def convert_dataset(source_dir, output_dir, duration=5):
 
 if __name__ == "__main__":
     data_dir = Path(__file__).resolve().parent / "data"
-    failures = convert_dataset(data_dir / "genre", data_dir / "melspectrogram_raw", duration=30)
+    failures = convert_dataset(data_dir / "genre", data_dir / "melspectrogram_30s", duration=30)
     raise SystemExit(1 if failures else 0)
