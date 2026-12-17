@@ -40,7 +40,11 @@ pip install -r requirements.txt
 
 ### 1. Mono Classification (`GTZAN_classification/`)
 
-*To be completed by Ron.*
+| Notebook | Description |
+|---|---|
+| `cnn_baseline.ipynb` | CNN baseline trained on mono GTZAN mel spectrograms.|
+| `cnn_lstm.ipynb` | CNN-LSTM baseline trained on mono GTZAN mel spectrograms.|
+| `mono_classification_architecture_test.ipynb` | Step-by-step architecture search over 21 CNN and CNN-LSTM configurations.|
 
 ### 2. Stereo Classification (`FMA_classification/`)
 
