@@ -71,7 +71,7 @@ The experiments explore Encoder–Decoder and Decoder-only Transformer architect
 | Notebook | Description |
 |---|---|
 | `song-completion-transformer.ipynb` | Establishes an Encoder–Decoder Transformer baseline for audio continuation. |
-| `song-completion-decoder-only.ipynb` | Explores the Decoder-only Transformer, data augmentation, and generation strategies. |
+| `song-completion-decoder-only.ipynb` | Explores the Decoder-only Transformer, data augmentation, Gaussian loss, copy connection, and generation strategies. |
 | `song-completion-decoder-only-genre-test.ipynb` | Evaluates the Decoder-only Transformer across different genres and hyperparameter configurations. |
 
 **Execution Instructions**
@@ -79,6 +79,7 @@ The experiments explore Encoder–Decoder and Decoder-only Transformer architect
 1. Open the `GTZAN_generation/` folder in VS Code or Jupyter Notebook.
 2. Download the [GTZAN dataset](https://www.kaggle.com/datasets/andradaolteanu/gtzan-dataset-music-genre-classification).
 3. Extract the dataset, rename `Data/genres_original/` to `gtzan_audio/`, and place it inside the `GTZAN_generation/` folder.
-4. Run the desired notebook. Audio preprocessing and model training are handled within each notebook.
+4. Make sure the `gtzan_audio/<genre>` exists and matches the selected genre in the selected notebook.
+5. Run the desired notebook. Audio preprocessing and model training are handled within each notebook.
 
 All three notebooks can be run independently.
