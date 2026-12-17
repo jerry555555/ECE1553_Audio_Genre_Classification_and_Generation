@@ -42,9 +42,19 @@ pip install -r requirements.txt
 
 | Notebook | Description |
 |---|---|
+| `convert_mel_spectrograms.py` | Converts the GTZAN audio into 30-second log-Mel spectrograms (128 Mel bins, hop length 512) saved in `data/melspectrogram_30s/`. |
+| `make_mels.py` | Creates five extra spectrogram sets with other Mel-bin and hop-length settings (64/96/128 bins, hop 512/1024), used by `mono_classification_architecture_test.ipynb`. |
 | `cnn_baseline.ipynb` | CNN baseline trained on mono GTZAN mel spectrograms.|
 | `cnn_lstm.ipynb` | CNN-LSTM baseline trained on mono GTZAN mel spectrograms.|
 | `mono_classification_architecture_test.ipynb` | Step-by-step architecture search over 21 CNN and CNN-LSTM configurations.|
+
+2. Open the `GTZAN_classification/` folder in VS Code or Jupyter Notebook.
+3. Create `GTZAN_classification/data/`.
+4. Download the [GTZAN dataset](https://www.kaggle.com/datasets/andradaolteanu/gtzan-dataset-music-genre-classification).
+5. Extract the dataset, rename `Data/genres_original/` to `genre/`, and place it inside the `GTZAN_classification/data/` folder.
+6. Run `convert_mel_spectrograms.py`. This creates `data/melspectrogram_30s/<genre>/*.npy`. `jazz.00054` will print "Failed" because the file is corrupt; that's expected. You end up with 999 tracks.
+7. Run `make_mels.py`. This creates mel spectrograms with different mel bins and hop lengths, used only by `mono_classification_architecture_test.ipynb`.
+8. Open `cnn_baseline.ipynb`, `cnn_lstm.ipynb`, or `mono_classification_architecture_test.ipynb` and run all cells.
 
 ### 2. Stereo Classification (`FMA_classification/`)
 
