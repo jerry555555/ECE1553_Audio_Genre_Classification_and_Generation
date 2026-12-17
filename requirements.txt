@@ -9,3 +9,4 @@ tqdm
 ipython
 ipykernel
 soundfile
+huggingface_hub
