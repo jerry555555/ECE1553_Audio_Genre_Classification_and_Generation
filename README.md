@@ -51,7 +51,7 @@ pip install -r requirements.txt
 2. Open the `GTZAN_classification/` folder in VS Code or Jupyter Notebook.
 3. Create `GTZAN_classification/data/`.
 4. Download the [GTZAN dataset](https://www.kaggle.com/datasets/andradaolteanu/gtzan-dataset-music-genre-classification).
-5. Extract the dataset, rename `Data/genres_original/` to `genre/`, and place it inside the `GTZAN_classification/data/` folder.
+5. Extract the dataset, rename `Data/genres_original/` to `genre/`, and place `genre` inside the `GTZAN_classification/data/` folder.
 6. Run `convert_mel_spectrograms.py`. This creates `data/melspectrogram_30s/<genre>/*.npy`. `jazz.00054` will print "Failed" because the file is corrupt; that's expected. You end up with 999 tracks.
 7. Run `make_mels.py`. This creates mel spectrograms with different mel bins and hop lengths, used only by `mono_classification_architecture_test.ipynb`.
 8. Open `cnn_baseline.ipynb`, `cnn_lstm.ipynb`, or `mono_classification_architecture_test.ipynb` and run all cells.
