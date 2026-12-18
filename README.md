@@ -73,6 +73,8 @@ The experiments explore Encoder–Decoder and Decoder-only Transformer architect
 | `song-completion-transformer.ipynb` | Establishes an Encoder–Decoder Transformer baseline for audio continuation. |
 | `song-completion-decoder-only.ipynb` | Explores the Decoder-only Transformer, data augmentation, Gaussian loss, copy connection, and generation strategies. |
 | `song-completion-decoder-only-genre-test.ipynb` | Evaluates the Decoder-only Transformer across different genres and hyperparameter configurations. |
+| `song-completion-decoder-only-fft.ipynb` | Post-presentation experiment exploring direct prediction of continuous FFT values. |
+| `song-completion-decoder-only-fft-tokens.ipynb` | Post-presentation experiment exploring tokenized FFT representations using discrete quantization. |
 
 **Execution Instructions**
 
